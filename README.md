@@ -175,3 +175,34 @@ GitHub: [satrajitsahu](https://github.com/satrajitsahu)
 ---
 
 *Built as a full-stack software development assessment project.*
+
+## AI Development Experience – Code0
+
+Code0 VS Code Extension was used during the planning phase of this project to organize the development workflow.
+
+### Code0 Activities
+
+1. **Project planning:** Used Code0 to create an initial development plan for the MERN Task Management System, covering the backend, frontend, database integration, and documentation.
+
+2. **Task breakdown:** Used Code0 to divide the project into nine smaller tasks, including backend scaffolding, Task model creation, API development, frontend components, dashboard, and README preparation.
+
+3. **Application architecture planning:** Used the generated plan to organize the implementation sequence and identify the major components required for the application.
+
+4. **AI-assisted implementation attempt:** Attempted to use Code0 to execute the planned development tasks. The automated execution encountered OpenRouter tool-call errors, so the generated implementation was not relied upon.
+
+5. **Independent implementation and verification:** Manually implemented the application and independently verified MongoDB connectivity, CRUD APIs, search, filtering, validation, frontend linting, and production build.
+
+### Independent Verification
+
+The final application was manually implemented, tested, and reviewed. Code0 was used for planning and workflow assistance; the final working implementation was independently developed and verified.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Add and Edit Task
+![Task Form](docs/screenshots/task-form.png)
+
+### Search and Filters
+![Task Filters](docs/screenshots/task-filters.png)
